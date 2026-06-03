@@ -1,0 +1,33 @@
+# Ignore large attachments and CCTV footage
+/CCTV Footage-20260529T160731Z-3-00144614ea/
+Assessment  Evaluation Frameworkb24a398.pdf
+Brigade Road - Store layoutc5f5d56.xlsx
+Brigade_Bangalore_10_April_26 (1)bc6219c.csv
+Purplle Tech Challenge 2026 _ Round 2 Problem Statement480e74e.pdf
+
+# Common ignores
+# Virtual env
+.venv/
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyc
+# pytest cache
+.pytest_cache/
+# Editor directories
+.vscode/
+.idea/
+# macOS files
+.DS_Store
+# Jupyter
+.ipynb_checkpoints/
+# Env files
+.env
+# Large ML models
+*.pt
+*.h5
+*.ckpt
+*.weights
+# Local DBs
+*.sqlite3
+*.db

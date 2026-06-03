@@ -1,0 +1,131 @@
+{
+  "store_id": "STORE_BLR_002",
+  "store_name": "Brigade_Bangalore",
+  "city": "Bangalore",
+  "open_hours": { "open": "10:00", "close": "22:00" },
+
+  "cameras": {
+    "CAM_1": {
+      "description": "Korean beauty / Face Shop skincare shelves — interior product zone",
+      "primary_zone": "SKINCARE",
+      "covers_zones": ["SKINCARE"],
+      "entry_line_y_ratio": 0.5,
+      "resolution": [1920, 1080],
+      "fps": 30
+    },
+    "CAM_2": {
+      "description": "Makeup section — Lakme, Maybelline, Faces Canada shelves + main floor",
+      "primary_zone": "MAKEUP",
+      "covers_zones": ["MAKEUP", "MAIN_FLOOR"],
+      "entry_line_y_ratio": 0.5,
+      "resolution": [1920, 1080],
+      "fps": 30
+    },
+    "CAM_3": {
+      "description": "Store entrance — glass door, Purplle signage, entry threshold",
+      "primary_zone": "ENTRY",
+      "covers_zones": ["ENTRY", "EXIT"],
+      "entry_line_y_ratio": 0.6,
+      "resolution": [1920, 1080],
+      "fps": 30
+    },
+    "CAM_4": {
+      "description": "Back stockroom / storage area — staff operations area",
+      "primary_zone": "STOCKROOM",
+      "covers_zones": ["STOCKROOM"],
+      "entry_line_y_ratio": 0.5,
+      "resolution": [1920, 1080],
+      "fps": 25
+    },
+    "CAM_5": {
+      "description": "Billing counter + POS terminal + accessories display",
+      "primary_zone": "BILLING",
+      "covers_zones": ["BILLING", "ACCESSORIES"],
+      "entry_line_y_ratio": 0.5,
+      "resolution": [1920, 1080],
+      "fps": 25
+    }
+  },
+
+  "zones": {
+    "ENTRY": {
+      "display_name": "Store Entry",
+      "type": "entry_exit",
+      "camera_ids": ["CAM_3"],
+      "sku_zone": null
+    },
+    "SKINCARE": {
+      "display_name": "Skincare Section",
+      "type": "product_zone",
+      "camera_ids": ["CAM_1"],
+      "sku_zone": "SKINCARE"
+    },
+    "MAKEUP": {
+      "display_name": "Makeup Section",
+      "type": "product_zone",
+      "camera_ids": ["CAM_2"],
+      "sku_zone": "MAKEUP"
+    },
+    "MAIN_FLOOR": {
+      "display_name": "Main Floor",
+      "type": "product_zone",
+      "camera_ids": ["CAM_2"],
+      "sku_zone": "GENERAL"
+    },
+    "STOCKROOM": {
+      "display_name": "Stockroom",
+      "type": "staff_zone",
+      "camera_ids": ["CAM_4"],
+      "sku_zone": null
+    },
+    "BILLING": {
+      "display_name": "Billing Counter",
+      "type": "billing",
+      "camera_ids": ["CAM_5"],
+      "sku_zone": "BILLING"
+    },
+    "ACCESSORIES": {
+      "display_name": "Accessories Display",
+      "type": "product_zone",
+      "camera_ids": ["CAM_5"],
+      "sku_zone": "ACCESSORIES"
+    }
+  },
+
+  "zone_polygons": {
+    "CAM_1": {
+      "SKINCARE": [
+        [0.0, 0.0], [1.0, 0.0], [1.0, 1.0], [0.0, 1.0]
+      ]
+    },
+    "CAM_2": {
+      "MAKEUP": [
+        [0.45, 0.0], [1.0, 0.0], [1.0, 1.0], [0.45, 1.0]
+      ],
+      "MAIN_FLOOR": [
+        [0.0, 0.0], [0.45, 0.0], [0.45, 1.0], [0.0, 1.0]
+      ]
+    },
+    "CAM_3": {
+      "ENTRY": [
+        [0.0, 0.0], [1.0, 0.0], [1.0, 0.6], [0.0, 0.6]
+      ],
+      "EXIT": [
+        [0.0, 0.6], [1.0, 0.6], [1.0, 1.0], [0.0, 1.0]
+      ]
+    },
+    "CAM_4": {
+      "STOCKROOM": [
+        [0.0, 0.0], [1.0, 0.0], [1.0, 1.0], [0.0, 1.0]
+      ]
+    },
+    "CAM_5": {
+      "BILLING": [
+        [0.0, 0.3], [0.55, 0.3], [0.55, 1.0], [0.0, 1.0]
+      ],
+      "ACCESSORIES": [
+        [0.55, 0.0], [1.0, 0.0], [1.0, 1.0], [0.55, 1.0]
+      ]
+    }
+  }
+}
